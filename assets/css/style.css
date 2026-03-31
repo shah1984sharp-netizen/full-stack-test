@@ -1,0 +1,60 @@
+body {
+    background: #f8f9fa;
+}
+
+.section {
+    margin-top: 50px;
+}
+
+.tabs {
+    border-right: 1px solid #ddd;
+}
+
+.tab-item {
+    padding: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+    background: #fff;
+}
+
+.tab-item.active {
+    background: #007bff;
+    color: white;
+}
+
+.slider {
+    padding: 20px;
+    background: white;
+    min-height: 200px;
+}
+
+.image-box img {
+    width: 100%;
+    height: auto;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    margin-right: 10px;
+}
+
+/* Mobile */
+
+@media(max-width:768px) {
+
+    .tabs {
+        display: none;
+    }
+
+    .image-box {
+        display: none;
+    }
+
+    .slider {
+        background-size: cover;
+        color: white;
+    }
+}
